@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Inferred skills and credentialed skills compared by evidence</title>
+  <desc>Two columns. The left column, labelled inferred skills, lists four evidence questions with typical answers: traces of activity, a model, often unclear criteria, and variable recency. The right column, labelled credentialed skills, lists the same four questions with typical answers: assessed work, a named issuer, published criteria, and a dated record.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="340" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="210" y="72" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Inferred skills</text>
+  <rect x="420" y="40" width="340" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="590" y="72" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Credentialed skills</text>
+  <rect x="40" y="110" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="210" y="146" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What: traces of activity or text</text>
+  <rect x="420" y="110" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="590" y="146" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What: assessed work or performance</text>
+  <rect x="40" y="190" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="210" y="226" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Who: a model, often hard to inspect</text>
+  <rect x="420" y="190" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="590" y="226" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Who: a named issuer and assessor</text>
+  <rect x="40" y="270" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="210" y="306" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Standard: often unclear or internal</text>
+  <rect x="420" y="270" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="590" y="306" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Standard: published criteria and level</text>
+  <rect x="40" y="350" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="210" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Record: may change when data changes</text>
+  <rect x="420" y="350" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="590" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Record: dated and checkable</text>
+</svg>

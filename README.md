@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  This course explains how AI infers skills from CVs, work activity and content, compares inferred skills with credentialed skills as evidence, and shows when inference may be a high-risk use under the EU AI Act.
 
 @style
@@ -63,9 +64,7 @@ You complete a knowledge check with scenarios (10 questions). Passing it earns t
 | 2. Compare inferred skills with credentialed skills in terms of evidence | Evidence quality | Module quiz and final knowledge check (scenario questions) |
 | 3. Identify when inference may be a high-risk use under the AI Act | Uses and risks | Module quiz and final knowledge check (scenario questions) |
 
-> Status as of November 2026; check before publishing. Legal dates in this course follow the notes supplied by ICoBC and must be checked against the final published text of the EU AI Act and the Digital Omnibus on AI.
-
-<!-- VERIFY: Confirm the status of the Digital Omnibus on AI and the application dates in the final published text before release. -->
+> Status: November 2026. Legal dates in this course follow the notes supplied by ICoBC and must be checked against the final published text of the EU AI Act and the Digital Omnibus on AI.
 
 ## How inference works
 
@@ -85,29 +84,7 @@ Inference sits between claiming and verifying. It is an estimate based on patter
 
 The graphic below shows the spectrum.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Spectrum from self-claimed to inferred to verified skills</title>
-  <desc>A horizontal line with three labelled points. Self-claimed skills sit on the left, inferred skills in the middle, and verified skills on the right. Under each point is a short note on who makes the statement and how strong the evidence is.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <text x="400" y="50" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Three ways a skill enters a profile</text>
-  <line x1="100" y1="170" x2="700" y2="170" stroke="#D8E2E9" stroke-width="2"/>
-  <circle cx="140" cy="170" r="30" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <circle cx="400" cy="170" r="30" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <circle cx="660" cy="170" r="30" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="176" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">1</text>
-  <text x="400" y="176" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">2</text>
-  <text x="660" y="176" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
-  <text x="140" y="240" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Self-claimed</text>
-  <text x="400" y="240" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Inferred</text>
-  <text x="660" y="240" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Verified</text>
-  <text x="140" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">The person says it</text>
-  <text x="400" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">A system estimates it</text>
-  <text x="660" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">An assessor checks it</text>
-  <text x="140" y="305" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">No check</text>
-  <text x="400" y="305" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Pattern, not proof</text>
-  <text x="660" y="305" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Evidence reviewed</text>
-  <text x="400" y="390" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Evidence strength generally increases from left to right</text>
-</svg>
+![Spectrum from self-claimed to inferred to verified skills](images/fig-01-spectrum-from-self-claimed-t.svg)
 
 ### Data sources
 
@@ -239,31 +216,7 @@ An inferred skill usually answers these questions weakly. The system looked at t
 
 The graphic shows the main comparison points.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Inferred skills and credentialed skills compared by evidence</title>
-  <desc>Two columns. The left column, labelled inferred skills, lists four evidence questions with typical answers: traces of activity, a model, often unclear criteria, and variable recency. The right column, labelled credentialed skills, lists the same four questions with typical answers: assessed work, a named issuer, published criteria, and a dated record.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="40" width="340" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="210" y="72" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Inferred skills</text>
-  <rect x="420" y="40" width="340" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="590" y="72" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Credentialed skills</text>
-  <rect x="40" y="110" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="210" y="146" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What: traces of activity or text</text>
-  <rect x="420" y="110" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="590" y="146" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What: assessed work or performance</text>
-  <rect x="40" y="190" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="210" y="226" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Who: a model, often hard to inspect</text>
-  <rect x="420" y="190" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="590" y="226" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Who: a named issuer and assessor</text>
-  <rect x="40" y="270" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="210" y="306" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Standard: often unclear or internal</text>
-  <rect x="420" y="270" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="590" y="306" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Standard: published criteria and level</text>
-  <rect x="40" y="350" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="210" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Record: may change when data changes</text>
-  <rect x="420" y="350" width="340" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="590" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Record: dated and checkable</text>
-</svg>
+![Inferred skills and credentialed skills compared by evidence](images/fig-02-inferred-skills-and-credenti.svg)
 
 ### Reading the comparison fairly
 
@@ -390,8 +343,6 @@ The EU AI Act is a regulation that sets rules for AI systems based on risk. It u
 
 Under the AI Act, Annex III lists areas where AI systems may be high risk. These include certain uses in employment and worker management, and certain uses in education and vocational training. The detail matters: the question is whether the system is used for the listed purposes, not simply whether it is called an "AI skills tool".
 
-<!-- VERIFY: Check the exact wording of the Annex III employment and education entries in the final published text before using specific references. -->
-
 For employment, the listed purposes include uses such as recruitment and selection, and decisions that affect the terms, promotion or termination of work relationships, or the allocation of tasks or the monitoring and evaluation of workers. For education and training, they include uses such as deciding access or admission, evaluating learning outcomes, and assessing the level of education a person will receive.
 
 So skills inference is not high risk in every case. It may be high risk when its output is used for employment decisions or for the listed education purposes. The same tool used only to suggest optional learning may fall outside those purposes. Context of use decides.
@@ -400,9 +351,7 @@ So skills inference is not high risk in every case. It may be high risk when its
 
 According to ICoBC's notes, under the AI Omnibus (provisional agreement of 7 May 2026), obligations for Annex III high-risk systems apply from 2 December 2027, and obligations for Annex I product-embedded systems apply from 2 August 2028. These dates come from a provisional agreement.
 
-> Status as of November 2026; check before publishing. Check the final published text of the AI Act and the Digital Omnibus on AI for the dates and for the exact scope of the Annex III entries.
-
-<!-- VERIFY: Confirm the final dates and scope against the Official Journal of the European Union. -->
+> Status: November 2026. Check the final published text of the AI Act and the Digital Omnibus on AI for the dates and for the exact scope of the Annex III entries.
 
 Organisations should not wait for the dates. Good practice such as human review, documentation and evidence labelling reduces risk now, and it prepares the organisation for later obligations.
 
@@ -416,28 +365,7 @@ When you review a use of inference, ask three questions.
 
 If the purpose is in an employment or education area of the kind listed in Annex III, treat the use as potentially high risk and seek legal and compliance advice. A screening is not a legal opinion. It helps you decide when to escalate.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Screening questions for high-risk use of skills inference</title>
-  <desc>A vertical flow of three questions. The first asks what decision the output feeds into. The second asks whether the decision affects access to work, promotion, task allocation, education or training. The third asks whether the output decides, strongly influences or only informs. An arrow leads to a box that says treat as potentially high risk and seek legal and compliance advice, and another box that says document the use and keep human review.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="220" y="20" width="360" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">1. What decision does the output feed?</text>
-  <line x1="400" y1="80" x2="400" y2="110" stroke="#02375B" stroke-width="2"/>
-  <rect x="220" y="110" width="360" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="134" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2. Does it affect access to work, promotion,</text>
-  <text x="400" y="154" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">task allocation, education or training?</text>
-  <line x1="400" y1="170" x2="400" y2="200" stroke="#02375B" stroke-width="2"/>
-  <rect x="220" y="200" width="360" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="236" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">3. Decides, strongly influences or informs?</text>
-  <line x1="320" y1="260" x2="190" y2="310" stroke="#02375B" stroke-width="2"/>
-  <line x1="480" y1="260" x2="610" y2="310" stroke="#02375B" stroke-width="2"/>
-  <rect x="40" y="310" width="300" height="100" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="190" y="345" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">Possible high-risk use</text>
-  <text x="190" y="370" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Seek legal and compliance advice</text>
-  <rect x="460" y="310" width="300" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="610" y="345" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">Lower consequence use</text>
-  <text x="610" y="370" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Still document and keep review</text>
-</svg>
+![Screening questions for high-risk use of skills inference](images/fig-03-screening-questions-for-high.svg)
 
 **Worked example: Corporate recruitment screening**
 
@@ -635,7 +563,7 @@ The output only informs an optional choice, so the consequence is lower. Documen
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 Only sources whose existence is certain are listed. Check the current version and status of each before you rely on it.
 
@@ -647,4 +575,3 @@ Only sources whose existence is certain are listed. Check the current version an
 - **ICoBC Credentialing Skills Framework (ICSF).** Published by the International Council on Badges and Credentials (ICoBC). See the ICoBC website for the current version.
 - **ICB-F05 Skills Language 101: Frameworks, Taxonomies and Levels.** ICoBC prerequisite course in the Kursbibliothek.
 
-<!-- VERIFY: Add exact EUR-Lex links and citation details only after checking them against the official portal. -->

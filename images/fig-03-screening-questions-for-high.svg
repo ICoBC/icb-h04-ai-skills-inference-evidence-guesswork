@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Screening questions for high-risk use of skills inference</title>
+  <desc>A vertical flow of three questions. The first asks what decision the output feeds into. The second asks whether the decision affects access to work, promotion, task allocation, education or training. The third asks whether the output decides, strongly influences or only informs. An arrow leads to a box that says treat as potentially high risk and seek legal and compliance advice, and another box that says document the use and keep human review.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="220" y="20" width="360" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">1. What decision does the output feed?</text>
+  <line x1="400" y1="80" x2="400" y2="110" stroke="#02375B" stroke-width="2"/>
+  <rect x="220" y="110" width="360" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="134" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2. Does it affect access to work, promotion,</text>
+  <text x="400" y="154" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">task allocation, education or training?</text>
+  <line x1="400" y1="170" x2="400" y2="200" stroke="#02375B" stroke-width="2"/>
+  <rect x="220" y="200" width="360" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="236" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">3. Decides, strongly influences or informs?</text>
+  <line x1="320" y1="260" x2="190" y2="310" stroke="#02375B" stroke-width="2"/>
+  <line x1="480" y1="260" x2="610" y2="310" stroke="#02375B" stroke-width="2"/>
+  <rect x="40" y="310" width="300" height="100" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="190" y="345" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">Possible high-risk use</text>
+  <text x="190" y="370" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Seek legal and compliance advice</text>
+  <rect x="460" y="310" width="300" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="610" y="345" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">Lower consequence use</text>
+  <text x="610" y="370" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Still document and keep review</text>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Spectrum from self-claimed to inferred to verified skills</title>
+  <desc>A horizontal line with three labelled points. Self-claimed skills sit on the left, inferred skills in the middle, and verified skills on the right. Under each point is a short note on who makes the statement and how strong the evidence is.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <text x="400" y="50" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Three ways a skill enters a profile</text>
+  <line x1="100" y1="170" x2="700" y2="170" stroke="#D8E2E9" stroke-width="2"/>
+  <circle cx="140" cy="170" r="30" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <circle cx="400" cy="170" r="30" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <circle cx="660" cy="170" r="30" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="140" y="176" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">1</text>
+  <text x="400" y="176" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">2</text>
+  <text x="660" y="176" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
+  <text x="140" y="240" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Self-claimed</text>
+  <text x="400" y="240" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Inferred</text>
+  <text x="660" y="240" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Verified</text>
+  <text x="140" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">The person says it</text>
+  <text x="400" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">A system estimates it</text>
+  <text x="660" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">An assessor checks it</text>
+  <text x="140" y="305" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">No check</text>
+  <text x="400" y="305" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Pattern, not proof</text>
+  <text x="660" y="305" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Evidence reviewed</text>
+  <text x="400" y="390" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Evidence strength generally increases from left to right</text>
+</svg>
